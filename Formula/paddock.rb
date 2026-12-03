@@ -7,7 +7,7 @@
 class Paddock < Formula
   desc "Watch and answer your coding agents from your phone"
   homepage "https://github.com/lntvan166/paddock"
-  version "0.17.15"
+  version "0.17.16"
   license "MIT"
 
   # paddock reads herdr's own socket protocol and does nothing without it, so
@@ -23,23 +23,23 @@ class Paddock < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lntvan166/paddock/releases/download/v0.17.15/paddock-macos-aarch64"
-      sha256 "13b5c45b68967c8ae519683e07fe71e0ee5c6c3c4e2dcb7025942b65ff76ed01"
+      url "https://github.com/lntvan166/paddock/releases/download/v0.17.16/paddock-macos-aarch64"
+      sha256 "065c062e7389a1bf05e44bf0bc7b81dfb5942e65fc538c5f9807977b2eaeb115"
     end
     on_intel do
-      url "https://github.com/lntvan166/paddock/releases/download/v0.17.15/paddock-macos-x86_64"
-      sha256 "e255cd0cad96fecb388d6dddc0d4ba4f7a994416d8d20c30ef8b626dd75f580f"
+      url "https://github.com/lntvan166/paddock/releases/download/v0.17.16/paddock-macos-x86_64"
+      sha256 "45177ed1e4f06465afc9de43c05d70b89ffa6a9b50adb00c81f4af3fe90517cc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lntvan166/paddock/releases/download/v0.17.15/paddock-linux-aarch64"
-      sha256 "73eccfffce172296259c921f046792d4b8df1a4458120b467a288d4df575e734"
+      url "https://github.com/lntvan166/paddock/releases/download/v0.17.16/paddock-linux-aarch64"
+      sha256 "e95c760e4be09e7987865448602c4ad6fbe8593c719bf80b0a080e645a663de4"
     end
     on_intel do
-      url "https://github.com/lntvan166/paddock/releases/download/v0.17.15/paddock-linux-x86_64"
-      sha256 "d7dd5858026ec67d029439559a1dd374114aab3fc176a5b70bbab08fe11c34cc"
+      url "https://github.com/lntvan166/paddock/releases/download/v0.17.16/paddock-linux-x86_64"
+      sha256 "3f5547cce1d2bf8fb2695e3b32f8901f0bd4c3921c6b7c013e6dbc3e5eec5223"
     end
   end
 
